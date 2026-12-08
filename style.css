@@ -1,0 +1,9 @@
+:root { color-scheme: light dark; }
+body { font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; gap: 16px; align-items: baseline; flex-wrap: wrap; border-bottom: 1px solid rgba(128,128,128,.3); padding-bottom: 12px; margin-bottom: 24px; }
+header strong { font-size: 20px; }
+header nav a { margin-right: 14px; }
+h1 { font-size: 30px; margin: 0 0 8px; }
+h2 { font-size: 21px; margin-top: 32px; }
+a { color: #0a84ff; }
+footer { margin-top: 48px; font-size: 14px; opacity: .7; }
