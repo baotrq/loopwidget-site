@@ -1,6 +1,7 @@
 # Loop Widget
 
-Support and privacy policy pages for the Loop Widget iOS app.
+Website for the Loop Widget iOS app.
 
-- Support: https://baotrq.github.io/loopwidget-site/
+- Home: https://baotrq.github.io/loopwidget-site/
+- Support: https://baotrq.github.io/loopwidget-site/support.html
 - Privacy Policy: https://baotrq.github.io/loopwidget-site/privacy.html
